@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+runtime/*.sqlite3*
+runtime/*.log
+runtime/*.pid
+artifacts/*.pt
+dist/
+.pytest_cache/
+.build-exe/
+StayGraph.exe
+사용자데이터/
+StayGraph-오류.txt
