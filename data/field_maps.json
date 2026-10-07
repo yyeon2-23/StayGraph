@@ -1,0 +1,30 @@
+{
+  "hotel": {
+    "id": "stay_id",
+    "customer": "guest_no",
+    "category": "service_code",
+    "at": "checkout_at",
+    "strength": "signal_strength"
+  },
+  "members": {
+    "id": "signal_id",
+    "customer": "member_no",
+    "category": "interest_code",
+    "at": "observed_at",
+    "strength": "affinity"
+  },
+  "shopping": {
+    "id": "order_no",
+    "customer": "buyer_id",
+    "category": "category_code",
+    "at": "paid_at",
+    "strength": "confidence"
+  },
+  "world": {
+    "id": "ticket_id",
+    "customer": "visitor_id",
+    "category": "ticket_category",
+    "at": "visited_at",
+    "strength": "weight"
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "source": "hotel",
+    "local_id": "hotel_demo_family",
+    "guest_key": "demo_family",
+    "verified": true
+  },
+  {
+    "source": "members",
+    "local_id": "members_demo_family",
+    "guest_key": "demo_family",
+    "verified": true
+  },
+  {
+    "source": "world",
+    "local_id": "world_demo_family",
+    "guest_key": "demo_family",
+    "verified": true
+  },
+  {
+    "source": "hotel",
+    "local_id": "hotel_demo_business",
+    "guest_key": "demo_business",
+    "verified": true
+  },
+  {
+    "source": "hotel",
+    "local_id": "hotel_demo_anniversary",
+    "guest_key": "demo_anniversary",
+    "verified": true
+  },
+  {
+    "source": "members",
+    "local_id": "members_demo_anniversary",
+    "guest_key": "demo_anniversary",
+    "verified": true
+  },
+  {
+    "source": "shopping",
+    "local_id": "shopping_demo_anniversary",
+    "guest_key": "demo_anniversary",
+    "verified": true
+  },
+  {
+    "source": "hotel",
+    "local_id": "hotel_demo_pet",
+    "guest_key": "demo_pet",
+    "verified": true
+  },
+  {
+    "source": "members",
+    "local_id": "members_demo_pet",
+    "guest_key": "demo_pet",
+    "verified": true
+  },
+  {
+    "source": "shopping",
+    "local_id": "shopping_demo_pet",
+    "guest_key": "demo_pet",
+    "verified": true
+  }
+]
