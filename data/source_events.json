@@ -1,0 +1,101 @@
+{
+  "hotel": [
+    {
+      "stay_id": "demo_family_hotel_0",
+      "guest_no": "hotel_demo_family",
+      "service_code": "family_stay",
+      "checkout_at": "2026-10-20T10:00:00+09:00",
+      "signal_strength": 0.9
+    },
+    {
+      "stay_id": "demo_business_hotel_0",
+      "guest_no": "hotel_demo_business",
+      "service_code": "business_stay",
+      "checkout_at": "2026-10-20T10:00:00+09:00",
+      "signal_strength": 0.9
+    },
+    {
+      "stay_id": "demo_business_hotel_1",
+      "guest_no": "hotel_demo_business",
+      "service_code": "business_stay",
+      "checkout_at": "2026-10-21T10:00:00+09:00",
+      "signal_strength": 0.9
+    },
+    {
+      "stay_id": "demo_anniversary_hotel_0",
+      "guest_no": "hotel_demo_anniversary",
+      "service_code": "dining_visit",
+      "checkout_at": "2026-10-20T10:00:00+09:00",
+      "signal_strength": 0.9
+    },
+    {
+      "stay_id": "demo_pet_hotel_0",
+      "guest_no": "hotel_demo_pet",
+      "service_code": "spa_stay",
+      "checkout_at": "2026-10-20T10:00:00+09:00",
+      "signal_strength": 0.9
+    }
+  ],
+  "members": [
+    {
+      "signal_id": "demo_family_members_0",
+      "member_no": "members_demo_family",
+      "interest_code": "family_interest",
+      "observed_at": "2026-10-20T10:00:00+09:00",
+      "affinity": 0.9
+    },
+    {
+      "signal_id": "demo_anniversary_members_0",
+      "member_no": "members_demo_anniversary",
+      "interest_code": "gourmet_interest",
+      "observed_at": "2026-10-20T10:00:00+09:00",
+      "affinity": 0.9
+    },
+    {
+      "signal_id": "demo_pet_members_0",
+      "member_no": "members_demo_pet",
+      "interest_code": "pet_interest",
+      "observed_at": "2026-10-20T10:00:00+09:00",
+      "affinity": 0.9
+    }
+  ],
+  "shopping": [
+    {
+      "order_no": "demo_anniversary_shopping_0",
+      "buyer_id": "shopping_demo_anniversary",
+      "category_code": "gourmet_purchase",
+      "paid_at": "2026-10-20T10:00:00+09:00",
+      "confidence": 0.9
+    },
+    {
+      "order_no": "demo_pet_shopping_0",
+      "buyer_id": "shopping_demo_pet",
+      "category_code": "pet_supplies",
+      "paid_at": "2026-10-20T10:00:00+09:00",
+      "confidence": 0.9
+    },
+    {
+      "order_no": "demo_pet_shopping_1",
+      "buyer_id": "shopping_demo_pet",
+      "category_code": "pet_supplies",
+      "paid_at": "2026-10-21T10:00:00+09:00",
+      "confidence": 0.9
+    }
+  ],
+  "world": [
+    {
+      "ticket_id": "demo_family_world_0",
+      "visitor_id": "world_demo_family",
+      "ticket_category": "park_visit",
+      "visited_at": "2026-10-20T10:00:00+09:00",
+      "weight": 0.9
+    },
+    {
+      "ticket_id": "demo_family_world_1",
+      "visitor_id": "world_demo_family",
+      "ticket_category": "park_visit",
+      "visited_at": "2026-10-21T10:00:00+09:00",
+      "weight": 0.9
+    }
+  ]
+}

@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "world_room_1",
+    "hotel_id": "world",
+    "hotel_name": "롯데호텔 월드",
+    "room_id": "world_room_1",
+    "kind": "room",
+    "region": "서울",
+    "name": "컴포트 객실",
+    "capacity": 4,
+    "price_per_night": 270000,
+    "features": {
+      "family": 1.0,
+      "leisure": 1.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 1.0,
+      "dining": 0.0,
+      "view": 0.2,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 0.5846153846153845
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 420000
+    },
+    "popularity": 0.95,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "world_room_1_package",
+    "hotel_id": "world",
+    "hotel_name": "롯데호텔 월드",
+    "room_id": "world_room_1",
+    "kind": "package",
+    "region": "서울",
+    "name": "컴포트 조식 패키지",
+    "capacity": 4,
+    "price_per_night": 315000,
+    "features": {
+      "family": 1.0,
+      "leisure": 1.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 1.0,
+      "dining": 0.0,
+      "view": 0.2,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 0.5846153846153845
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 465000
+    },
+    "popularity": 0.97,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "world_room_2",
+    "hotel_id": "world",
+    "hotel_name": "롯데호텔 월드",
+    "room_id": "world_room_2",
+    "kind": "room",
+    "region": "서울",
+    "name": "프리미어 객실",
+    "capacity": 4,
+    "price_per_night": 325000,
+    "features": {
+      "family": 1.0,
+      "leisure": 1.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 1.0,
+      "dining": 0.0,
+      "view": 0.7,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 0.5846153846153845
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 475000
+    },
+    "popularity": 0.88,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "world_room_2_package",
+    "hotel_id": "world",
+    "hotel_name": "롯데호텔 월드",
+    "room_id": "world_room_2",
+    "kind": "package",
+    "region": "서울",
+    "name": "프리미어 조식 패키지",
+    "capacity": 4,
+    "price_per_night": 370000,
+    "features": {
+      "family": 1.0,
+      "leisure": 1.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 1.0,
+      "dining": 0.0,
+      "view": 0.7,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 0.5846153846153845
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 520000
+    },
+    "popularity": 0.9,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "mapo_room_1",
+    "hotel_id": "mapo",
+    "hotel_name": "롯데시티호텔 마포",
+    "room_id": "mapo_room_1",
+    "kind": "room",
+    "region": "서울",
+    "name": "컴포트 객실",
+    "capacity": 2,
+    "price_per_night": 145000,
+    "features": {
+      "family": 0.0,
+      "leisure": 0.0,
+      "business": 1.0,
+      "transit": 1.0,
+      "breakfast": 0.0,
+      "dining": 0.0,
+      "view": 0.2,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 1.0
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 295000
+    },
+    "popularity": 0.93,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "mapo_room_1_package",
+    "hotel_id": "mapo",
+    "hotel_name": "롯데시티호텔 마포",
+    "room_id": "mapo_room_1",
+    "kind": "package",
+    "region": "서울",
+    "name": "컴포트 조식 패키지",
+    "capacity": 2,
+    "price_per_night": 190000,
+    "features": {
+      "family": 0.0,
+      "leisure": 0.0,
+      "business": 1.0,
+      "transit": 1.0,
+      "breakfast": 1,
+      "dining": 0.0,
+      "view": 0.2,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 1.0
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 340000
+    },
+    "popularity": 0.95,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "mapo_room_2",
+    "hotel_id": "mapo",
+    "hotel_name": "롯데시티호텔 마포",
+    "room_id": "mapo_room_2",
+    "kind": "room",
+    "region": "서울",
+    "name": "프리미어 객실",
+    "capacity": 2,
+    "price_per_night": 200000,
+    "features": {
+      "family": 0.0,
+      "leisure": 0.0,
+      "business": 1.0,
+      "transit": 1.0,
+      "breakfast": 0.0,
+      "dining": 0.0,
+      "view": 0.7,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 1.0
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 350000
+    },
+    "popularity": 0.86,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "mapo_room_2_package",
+    "hotel_id": "mapo",
+    "hotel_name": "롯데시티호텔 마포",
+    "room_id": "mapo_room_2",
+    "kind": "package",
+    "region": "서울",
+    "name": "프리미어 조식 패키지",
+    "capacity": 2,
+    "price_per_night": 245000,
+    "features": {
+      "family": 0.0,
+      "leisure": 0.0,
+      "business": 1.0,
+      "transit": 1.0,
+      "breakfast": 1,
+      "dining": 0.0,
+      "view": 0.7,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 1.0
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 395000
+    },
+    "popularity": 0.88,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "signiel_room_1",
+    "hotel_id": "signiel",
+    "hotel_name": "시그니엘 서울",
+    "room_id": "signiel_room_1",
+    "kind": "room",
+    "region": "서울",
+    "name": "컴포트 객실",
+    "capacity": 2,
+    "price_per_night": 580000,
+    "features": {
+      "family": 0.0,
+      "leisure": 0.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 0.0,
+      "dining": 1.0,
+      "view": 1.0,
+      "wellness": 1.0,
+      "pet": 0.0,
+      "value": 0.10769230769230764
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 730000
+    },
+    "popularity": 0.91,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "signiel_room_1_package",
+    "hotel_id": "signiel",
+    "hotel_name": "시그니엘 서울",
+    "room_id": "signiel_room_1",
+    "kind": "package",
+    "region": "서울",
+    "name": "컴포트 조식 패키지",
+    "capacity": 2,
+    "price_per_night": 625000,
+    "features": {
+      "family": 0.0,
+      "leisure": 0.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 1,
+      "dining": 1.0,
+      "view": 1.0,
+      "wellness": 1.0,
+      "pet": 0.0,
+      "value": 0.10769230769230764
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 775000
+    },
+    "popularity": 0.93,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "signiel_room_2",
+    "hotel_id": "signiel",
+    "hotel_name": "시그니엘 서울",
+    "room_id": "signiel_room_2",
+    "kind": "room",
+    "region": "서울",
+    "name": "프리미어 객실",
+    "capacity": 2,
+    "price_per_night": 635000,
+    "features": {
+      "family": 0.0,
+      "leisure": 0.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 0.0,
+      "dining": 1.0,
+      "view": 1.0,
+      "wellness": 1.0,
+      "pet": 0.0,
+      "value": 0.10769230769230764
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 785000
+    },
+    "popularity": 0.84,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "signiel_room_2_package",
+    "hotel_id": "signiel",
+    "hotel_name": "시그니엘 서울",
+    "room_id": "signiel_room_2",
+    "kind": "package",
+    "region": "서울",
+    "name": "프리미어 조식 패키지",
+    "capacity": 2,
+    "price_per_night": 680000,
+    "features": {
+      "family": 0.0,
+      "leisure": 0.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 1,
+      "dining": 1.0,
+      "view": 1.0,
+      "wellness": 1.0,
+      "pet": 0.0,
+      "value": 0.10769230769230764
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 830000
+    },
+    "popularity": 0.86,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "hongdae_room_1",
+    "hotel_id": "hongdae",
+    "hotel_name": "L7 홍대",
+    "room_id": "hongdae_room_1",
+    "kind": "room",
+    "region": "서울",
+    "name": "컴포트 객실",
+    "capacity": 3,
+    "price_per_night": 190000,
+    "features": {
+      "family": 0.0,
+      "leisure": 1.0,
+      "business": 0.0,
+      "transit": 1.0,
+      "breakfast": 0.0,
+      "dining": 0.0,
+      "view": 0.2,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 1.0
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 340000
+    },
+    "popularity": 0.89,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "hongdae_room_1_package",
+    "hotel_id": "hongdae",
+    "hotel_name": "L7 홍대",
+    "room_id": "hongdae_room_1",
+    "kind": "package",
+    "region": "서울",
+    "name": "컴포트 조식 패키지",
+    "capacity": 3,
+    "price_per_night": 235000,
+    "features": {
+      "family": 0.0,
+      "leisure": 1.0,
+      "business": 0.0,
+      "transit": 1.0,
+      "breakfast": 1,
+      "dining": 0.0,
+      "view": 0.2,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 1.0
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 385000
+    },
+    "popularity": 0.91,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "hongdae_room_2",
+    "hotel_id": "hongdae",
+    "hotel_name": "L7 홍대",
+    "room_id": "hongdae_room_2",
+    "kind": "room",
+    "region": "서울",
+    "name": "프리미어 객실",
+    "capacity": 3,
+    "price_per_night": 245000,
+    "features": {
+      "family": 0.0,
+      "leisure": 1.0,
+      "business": 0.0,
+      "transit": 1.0,
+      "breakfast": 0.0,
+      "dining": 0.0,
+      "view": 0.7,
+      "wellness": 0.0,
+      "pet": 1.0,
+      "value": 1.0
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": true,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 395000
+    },
+    "popularity": 0.82,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "hongdae_room_2_package",
+    "hotel_id": "hongdae",
+    "hotel_name": "L7 홍대",
+    "room_id": "hongdae_room_2",
+    "kind": "package",
+    "region": "서울",
+    "name": "프리미어 조식 패키지",
+    "capacity": 3,
+    "price_per_night": 290000,
+    "features": {
+      "family": 0.0,
+      "leisure": 1.0,
+      "business": 0.0,
+      "transit": 1.0,
+      "breakfast": 1,
+      "dining": 0.0,
+      "view": 0.7,
+      "wellness": 0.0,
+      "pet": 1.0,
+      "value": 1.0
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": true,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 440000
+    },
+    "popularity": 0.84,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "busan_room_1",
+    "hotel_id": "busan",
+    "hotel_name": "롯데호텔 부산",
+    "room_id": "busan_room_1",
+    "kind": "room",
+    "region": "부산",
+    "name": "컴포트 객실",
+    "capacity": 3,
+    "price_per_night": 220000,
+    "features": {
+      "family": 0.0,
+      "leisure": 0.0,
+      "business": 1.0,
+      "transit": 1.0,
+      "breakfast": 0.0,
+      "dining": 1.0,
+      "view": 0.2,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 0.6615384615384615
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 370000
+    },
+    "popularity": 0.87,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "busan_room_1_package",
+    "hotel_id": "busan",
+    "hotel_name": "롯데호텔 부산",
+    "room_id": "busan_room_1",
+    "kind": "package",
+    "region": "부산",
+    "name": "컴포트 조식 패키지",
+    "capacity": 3,
+    "price_per_night": 265000,
+    "features": {
+      "family": 0.0,
+      "leisure": 0.0,
+      "business": 1.0,
+      "transit": 1.0,
+      "breakfast": 1,
+      "dining": 1.0,
+      "view": 0.2,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 0.6615384615384615
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 415000
+    },
+    "popularity": 0.89,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "busan_room_2",
+    "hotel_id": "busan",
+    "hotel_name": "롯데호텔 부산",
+    "room_id": "busan_room_2",
+    "kind": "room",
+    "region": "부산",
+    "name": "프리미어 객실",
+    "capacity": 3,
+    "price_per_night": 275000,
+    "features": {
+      "family": 0.0,
+      "leisure": 0.0,
+      "business": 1.0,
+      "transit": 1.0,
+      "breakfast": 0.0,
+      "dining": 1.0,
+      "view": 0.7,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 0.6615384615384615
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 425000
+    },
+    "popularity": 0.8,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "busan_room_2_package",
+    "hotel_id": "busan",
+    "hotel_name": "롯데호텔 부산",
+    "room_id": "busan_room_2",
+    "kind": "package",
+    "region": "부산",
+    "name": "프리미어 조식 패키지",
+    "capacity": 3,
+    "price_per_night": 320000,
+    "features": {
+      "family": 0.0,
+      "leisure": 0.0,
+      "business": 1.0,
+      "transit": 1.0,
+      "breakfast": 1,
+      "dining": 1.0,
+      "view": 0.7,
+      "wellness": 0.0,
+      "pet": 0.0,
+      "value": 0.6615384615384615
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 470000
+    },
+    "popularity": 0.82,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "jeju_room_1",
+    "hotel_id": "jeju",
+    "hotel_name": "롯데호텔 제주",
+    "room_id": "jeju_room_1",
+    "kind": "room",
+    "region": "제주",
+    "name": "컴포트 객실",
+    "capacity": 4,
+    "price_per_night": 320000,
+    "features": {
+      "family": 1.0,
+      "leisure": 0.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 0.0,
+      "dining": 0.0,
+      "view": 1.0,
+      "wellness": 1.0,
+      "pet": 0.0,
+      "value": 0.5076923076923077
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 470000
+    },
+    "popularity": 0.85,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "jeju_room_1_package",
+    "hotel_id": "jeju",
+    "hotel_name": "롯데호텔 제주",
+    "room_id": "jeju_room_1",
+    "kind": "package",
+    "region": "제주",
+    "name": "컴포트 조식 패키지",
+    "capacity": 4,
+    "price_per_night": 365000,
+    "features": {
+      "family": 1.0,
+      "leisure": 0.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 1,
+      "dining": 0.0,
+      "view": 1.0,
+      "wellness": 1.0,
+      "pet": 0.0,
+      "value": 0.5076923076923077
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 515000
+    },
+    "popularity": 0.87,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "jeju_room_2",
+    "hotel_id": "jeju",
+    "hotel_name": "롯데호텔 제주",
+    "room_id": "jeju_room_2",
+    "kind": "room",
+    "region": "제주",
+    "name": "프리미어 객실",
+    "capacity": 4,
+    "price_per_night": 375000,
+    "features": {
+      "family": 1.0,
+      "leisure": 0.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 0.0,
+      "dining": 0.0,
+      "view": 1.0,
+      "wellness": 1.0,
+      "pet": 1.0,
+      "value": 0.5076923076923077
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": true,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 525000
+    },
+    "popularity": 0.78,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "jeju_room_2_package",
+    "hotel_id": "jeju",
+    "hotel_name": "롯데호텔 제주",
+    "room_id": "jeju_room_2",
+    "kind": "package",
+    "region": "제주",
+    "name": "프리미어 조식 패키지",
+    "capacity": 4,
+    "price_per_night": 420000,
+    "features": {
+      "family": 1.0,
+      "leisure": 0.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 1,
+      "dining": 0.0,
+      "view": 1.0,
+      "wellness": 1.0,
+      "pet": 1.0,
+      "value": 0.5076923076923077
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": true,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 570000
+    },
+    "popularity": 0.8,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "sokcho_room_1",
+    "hotel_id": "sokcho",
+    "hotel_name": "롯데리조트 속초",
+    "room_id": "sokcho_room_1",
+    "kind": "room",
+    "region": "속초",
+    "name": "컴포트 객실",
+    "capacity": 4,
+    "price_per_night": 280000,
+    "features": {
+      "family": 1.0,
+      "leisure": 1.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 0.0,
+      "dining": 0.0,
+      "view": 0.2,
+      "wellness": 1.0,
+      "pet": 0.0,
+      "value": 0.5692307692307692
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 430000
+    },
+    "popularity": 0.83,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "sokcho_room_1_package",
+    "hotel_id": "sokcho",
+    "hotel_name": "롯데리조트 속초",
+    "room_id": "sokcho_room_1",
+    "kind": "package",
+    "region": "속초",
+    "name": "컴포트 조식 패키지",
+    "capacity": 4,
+    "price_per_night": 325000,
+    "features": {
+      "family": 1.0,
+      "leisure": 1.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 1,
+      "dining": 0.0,
+      "view": 0.2,
+      "wellness": 1.0,
+      "pet": 0.0,
+      "value": 0.5692307692307692
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": false,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 475000
+    },
+    "popularity": 0.85,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "sokcho_room_2",
+    "hotel_id": "sokcho",
+    "hotel_name": "롯데리조트 속초",
+    "room_id": "sokcho_room_2",
+    "kind": "room",
+    "region": "속초",
+    "name": "프리미어 객실",
+    "capacity": 4,
+    "price_per_night": 335000,
+    "features": {
+      "family": 1.0,
+      "leisure": 1.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 0.0,
+      "dining": 0.0,
+      "view": 0.7,
+      "wellness": 1.0,
+      "pet": 1.0,
+      "value": 0.5692307692307692
+    },
+    "benefits": [],
+    "pet_policy": {
+      "allowed": true,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 485000
+    },
+    "popularity": 0.76,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  },
+  {
+    "id": "sokcho_room_2_package",
+    "hotel_id": "sokcho",
+    "hotel_name": "롯데리조트 속초",
+    "room_id": "sokcho_room_2",
+    "kind": "package",
+    "region": "속초",
+    "name": "프리미어 조식 패키지",
+    "capacity": 4,
+    "price_per_night": 380000,
+    "features": {
+      "family": 1.0,
+      "leisure": 1.0,
+      "business": 0.0,
+      "transit": 0.0,
+      "breakfast": 1,
+      "dining": 0.0,
+      "view": 0.7,
+      "wellness": 1.0,
+      "pet": 1.0,
+      "value": 0.5692307692307692
+    },
+    "benefits": [
+      {
+        "type": "breakfast",
+        "label": "조식",
+        "quantity": 2
+      }
+    ],
+    "pet_policy": {
+      "allowed": true,
+      "max_weight_kg": 10,
+      "max_count": 1,
+      "fee_per_night": 30000
+    },
+    "min_nights": 1,
+    "max_nights": 14,
+    "booking_start": "2026-01-01",
+    "booking_end": "2027-12-30",
+    "stay_start": "2026-01-01",
+    "stay_end": "2027-12-31",
+    "default_inventory": 3,
+    "inventory_by_date": {
+      "2026-12-24": 0,
+      "2026-12-25": 0
+    },
+    "daily_price_overrides": {
+      "2026-12-31": 530000
+    },
+    "popularity": 0.78,
+    "synthetic": true,
+    "source_status": "illustrative_only_not_live_inventory"
+  }
+]

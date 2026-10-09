@@ -1,0 +1,92 @@
+[
+  {
+    "guest_key": "demo_family",
+    "source": "hotel",
+    "purpose": "personalization",
+    "allowed": true,
+    "starts_at": "2026-01-01T00:00:00Z",
+    "expires_at": "2028-01-01T00:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "guest_key": "demo_family",
+    "source": "members",
+    "purpose": "personalization",
+    "allowed": true,
+    "starts_at": "2026-01-01T00:00:00Z",
+    "expires_at": "2028-01-01T00:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "guest_key": "demo_family",
+    "source": "world",
+    "purpose": "personalization",
+    "allowed": true,
+    "starts_at": "2026-01-01T00:00:00Z",
+    "expires_at": "2028-01-01T00:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "guest_key": "demo_business",
+    "source": "hotel",
+    "purpose": "personalization",
+    "allowed": true,
+    "starts_at": "2026-01-01T00:00:00Z",
+    "expires_at": "2028-01-01T00:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "guest_key": "demo_anniversary",
+    "source": "hotel",
+    "purpose": "personalization",
+    "allowed": true,
+    "starts_at": "2026-01-01T00:00:00Z",
+    "expires_at": "2028-01-01T00:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "guest_key": "demo_anniversary",
+    "source": "members",
+    "purpose": "personalization",
+    "allowed": true,
+    "starts_at": "2026-01-01T00:00:00Z",
+    "expires_at": "2028-01-01T00:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "guest_key": "demo_anniversary",
+    "source": "shopping",
+    "purpose": "personalization",
+    "allowed": true,
+    "starts_at": "2026-01-01T00:00:00Z",
+    "expires_at": "2028-01-01T00:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "guest_key": "demo_pet",
+    "source": "hotel",
+    "purpose": "personalization",
+    "allowed": true,
+    "starts_at": "2026-01-01T00:00:00Z",
+    "expires_at": "2028-01-01T00:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "guest_key": "demo_pet",
+    "source": "members",
+    "purpose": "personalization",
+    "allowed": true,
+    "starts_at": "2026-01-01T00:00:00Z",
+    "expires_at": "2028-01-01T00:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "guest_key": "demo_pet",
+    "source": "shopping",
+    "purpose": "personalization",
+    "allowed": true,
+    "starts_at": "2026-01-01T00:00:00Z",
+    "expires_at": "2028-01-01T00:00:00Z",
+    "revoked_at": null
+  }
+]

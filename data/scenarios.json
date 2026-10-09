@@ -1,0 +1,137 @@
+[
+  {
+    "id": "family",
+    "title": "가족 여행",
+    "description": "호텔·멤버스·테마파크의 연결",
+    "request": {
+      "guest_key": "demo_family",
+      "context": {
+        "check_in": "2026-11-15",
+        "check_out": "2026-11-17",
+        "region": "서울",
+        "adults": 2,
+        "children": 2,
+        "budget_per_night": 400000,
+        "purpose": "family",
+        "preferences": [],
+        "pet_attending": null
+      },
+      "enabled_sources": [
+        "hotel",
+        "members",
+        "shopping",
+        "world"
+      ],
+      "ranking": "hybrid",
+      "top_k": 3
+    }
+  },
+  {
+    "id": "business",
+    "title": "출장",
+    "description": "투숙 이력과 업무·교통 편의",
+    "request": {
+      "guest_key": "demo_business",
+      "context": {
+        "check_in": "2026-11-15",
+        "check_out": "2026-11-17",
+        "region": "서울",
+        "adults": 1,
+        "children": 0,
+        "budget_per_night": 250000,
+        "purpose": "business",
+        "preferences": [],
+        "pet_attending": null
+      },
+      "enabled_sources": [
+        "hotel",
+        "members",
+        "shopping",
+        "world"
+      ],
+      "ranking": "hybrid",
+      "top_k": 3
+    }
+  },
+  {
+    "id": "anniversary",
+    "title": "기념일",
+    "description": "명시한 여행 목적과 미식 관심",
+    "request": {
+      "guest_key": "demo_anniversary",
+      "context": {
+        "check_in": "2026-11-15",
+        "check_out": "2026-11-17",
+        "region": "서울",
+        "adults": 2,
+        "children": 0,
+        "budget_per_night": 800000,
+        "purpose": "anniversary",
+        "preferences": [],
+        "pet_attending": null
+      },
+      "enabled_sources": [
+        "hotel",
+        "members",
+        "shopping",
+        "world"
+      ],
+      "ranking": "hybrid",
+      "top_k": 3
+    }
+  },
+  {
+    "id": "new",
+    "title": "신규 고객",
+    "description": "이력이 없어도 현재 조건으로",
+    "request": {
+      "guest_key": "demo_new",
+      "context": {
+        "check_in": "2026-11-15",
+        "check_out": "2026-11-17",
+        "region": "서울",
+        "adults": 3,
+        "children": 0,
+        "budget_per_night": 350000,
+        "purpose": "unspecified",
+        "preferences": [],
+        "pet_attending": null
+      },
+      "enabled_sources": [
+        "hotel",
+        "members",
+        "shopping",
+        "world"
+      ],
+      "ranking": "hybrid",
+      "top_k": 3
+    }
+  },
+  {
+    "id": "pet",
+    "title": "반려동물 관심",
+    "description": "쇼핑 신호로 관심을 추정",
+    "request": {
+      "guest_key": "demo_pet",
+      "context": {
+        "check_in": "2026-11-15",
+        "check_out": "2026-11-17",
+        "region": "서울",
+        "adults": 2,
+        "children": 0,
+        "budget_per_night": 400000,
+        "purpose": "unspecified",
+        "preferences": [],
+        "pet_attending": null
+      },
+      "enabled_sources": [
+        "hotel",
+        "members",
+        "shopping",
+        "world"
+      ],
+      "ranking": "hybrid",
+      "top_k": 3
+    }
+  }
+]
