@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "labels": {
+    "family": "가족·키즈",
+    "leisure": "액티비티",
+    "business": "업무 편의",
+    "transit": "교통 접근성",
+    "breakfast": "조식",
+    "dining": "미식·다이닝",
+    "view": "전망",
+    "wellness": "휴식·웰니스",
+    "pet": "반려동물 관심",
+    "value": "합리적 가격"
+  },
+  "relations": [
+    {
+      "id": "hotel_family_stay_family",
+      "source": "hotel",
+      "category": "family_stay",
+      "feature": "family",
+      "strength": 1.0,
+      "enabled": true
+    },
+    {
+      "id": "hotel_family_stay_breakfast",
+      "source": "hotel",
+      "category": "family_stay",
+      "feature": "breakfast",
+      "strength": 0.7,
+      "enabled": true
+    },
+    {
+      "id": "hotel_business_stay_business",
+      "source": "hotel",
+      "category": "business_stay",
+      "feature": "business",
+      "strength": 1.0,
+      "enabled": true
+    },
+    {
+      "id": "hotel_business_stay_transit",
+      "source": "hotel",
+      "category": "business_stay",
+      "feature": "transit",
+      "strength": 0.9,
+      "enabled": true
+    },
+    {
+      "id": "hotel_business_stay_breakfast",
+      "source": "hotel",
+      "category": "business_stay",
+      "feature": "breakfast",
+      "strength": 0.5,
+      "enabled": true
+    },
+    {
+      "id": "hotel_dining_visit_dining",
+      "source": "hotel",
+      "category": "dining_visit",
+      "feature": "dining",
+      "strength": 1.0,
+      "enabled": true
+    },
+    {
+      "id": "hotel_dining_visit_view",
+      "source": "hotel",
+      "category": "dining_visit",
+      "feature": "view",
+      "strength": 0.6,
+      "enabled": true
+    },
+    {
+      "id": "hotel_spa_stay_wellness",
+      "source": "hotel",
+      "category": "spa_stay",
+      "feature": "wellness",
+      "strength": 1.0,
+      "enabled": true
+    },
+    {
+      "id": "members_family_interest_family",
+      "source": "members",
+      "category": "family_interest",
+      "feature": "family",
+      "strength": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "members_family_interest_leisure",
+      "source": "members",
+      "category": "family_interest",
+      "feature": "leisure",
+      "strength": 0.6,
+      "enabled": true
+    },
+    {
+      "id": "members_gourmet_interest_dining",
+      "source": "members",
+      "category": "gourmet_interest",
+      "feature": "dining",
+      "strength": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "members_pet_interest_pet",
+      "source": "members",
+      "category": "pet_interest",
+      "feature": "pet",
+      "strength": 0.65,
+      "enabled": true
+    },
+    {
+      "id": "shopping_pet_supplies_pet",
+      "source": "shopping",
+      "category": "pet_supplies",
+      "feature": "pet",
+      "strength": 0.85,
+      "enabled": true
+    },
+    {
+      "id": "shopping_gourmet_purchase_dining",
+      "source": "shopping",
+      "category": "gourmet_purchase",
+      "feature": "dining",
+      "strength": 0.7,
+      "enabled": true
+    },
+    {
+      "id": "shopping_outdoor_goods_leisure",
+      "source": "shopping",
+      "category": "outdoor_goods",
+      "feature": "leisure",
+      "strength": 0.5,
+      "enabled": true
+    },
+    {
+      "id": "shopping_outdoor_goods_wellness",
+      "source": "shopping",
+      "category": "outdoor_goods",
+      "feature": "wellness",
+      "strength": 0.4,
+      "enabled": true
+    },
+    {
+      "id": "world_park_visit_leisure",
+      "source": "world",
+      "category": "park_visit",
+      "feature": "leisure",
+      "strength": 1.0,
+      "enabled": true
+    },
+    {
+      "id": "world_park_visit_family",
+      "source": "world",
+      "category": "park_visit",
+      "feature": "family",
+      "strength": 0.7,
+      "enabled": true
+    }
+  ]
+}
