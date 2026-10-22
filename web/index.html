@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#242322"><meta name="description" content="여행 조건과 관심사를 연결하는 StayGraph 맞춤 호텔 추천 체험">
+  <title>StayGraph · 나에게 맞는 여행</title>
+  <link rel="stylesheet" href="/static/hotel-base.css"><link rel="stylesheet" href="/static/customer.css">
+  <link rel="preload" as="image" href="/static/assets/lotte/hero-room.webp">
+  <script type="module" src="/static/customer.js"></script>
+<link rel="stylesheet" href="/static/graphrag.css"><script src="/static/graphrag.js" defer></script></head>
+<body class="customer-page">
+<a class="skip-link" href="#booking-form">객실 검색 바로가기</a>
+<header class="customer-header">
+  <div class="header-top">
+    <a href="/" class="brand" aria-label="StayGraph 홈"><span class="brand-emblem" aria-hidden="true">S</span><span>STAYGRAPH<small>PERSONAL STAYS &amp; EXPERIENCES</small></span></a>
+    <div class="utility-nav"><span class="demo-mark">LOTTE AX CHALLENGE 2026</span><a href="#journey-guide">이용 안내</a><a href="/admin">관리자 페이지 ↗</a><span class="locale">한국어 <span aria-hidden="true">⌄</span> &nbsp; KRW</span></div>
+  </div>
+  <div class="header-bottom"><a class="hotel-title" href="#home">나를 위한 호텔, StayGraph</a><nav aria-label="주 메뉴"><a href="#journey-guide">StayGraph 소개</a><a href="#booking-panel">객실 찾기</a><a href="#results-area">맞춤 추천</a><a href="#experiences">특별한 경험</a><a href="/admin">온톨로지 관리</a></nav><a class="mobile-book" href="#booking-panel">객실 찾기 ↗</a></div>
+</header>
+<main class="customer-main">
+  <section class="customer-hero" id="home" aria-label="나를 위한 여행">
+    <div class="hero-slides" aria-hidden="true"><img class="hero-image active" src="/static/assets/lotte/hero-room.webp" alt="" fetchpriority="high"><img class="hero-image" src="/static/assets/lotte/1358-1920-mai-LTSE.webp" alt=""><img class="hero-image" src="/static/assets/lotte/250818-1-1920-mai-GLOBAL.webp" alt=""></div>
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow" id="hero-eyebrow">YOUR STAY, THOUGHTFULLY CONNECTED</p>
+      <h1 id="hero-title">나를 위한 특별한 머무름</h1>
+      <p class="hero-description" id="hero-description">Every stay, your way.<br>당신의 취향과 여행에 어울리는 휴식을 만나보세요.</p>
+      <a class="hero-link" href="#results-area">맞춤 객실 살펴보기 <span aria-hidden="true">→</span></a>
+      <div class="slider-controls" role="group" aria-label="메인 이미지 슬라이드"><span class="slider-progress"><i id="slide-progress"></i></span><span id="slide-count" aria-live="off">1 / 3</span><button type="button" id="slide-prev" aria-label="이전 슬라이드">‹</button><button type="button" id="slide-pause" aria-label="자동 슬라이드 재생" aria-pressed="true">▷</button><button type="button" id="slide-next" aria-label="다음 슬라이드">›</button></div>
+    </div>
+    <aside class="booking-panel" id="booking-panel" aria-label="맞춤 객실 검색">
+      <a class="booking-benefit" href="#journey-guide"><span class="benefit-icon" aria-hidden="true">◇</span><span>당신의 관심이, 나다운 여행으로.</span><span aria-hidden="true">›</span></a>
+      <div class="booking-tabs"><span class="active">객실 · 패키지</span><a href="#results-area">추천 결과 <span aria-hidden="true">↗</span></a></div>
+      <form id="booking-form">
+        <div class="booking-field"><label for="region">여행 지역</label><select id="region"><option>서울</option><option>부산</option><option>제주</option><option>속초</option></select></div>
+        <div class="booking-field date-fields"><div class="field-caption">체크인 / 아웃 <span id="night-count"></span></div><div class="form-row"><label for="check-in" class="sr-only">체크인</label><input id="check-in" aria-label="체크인" type="date" required><span class="date-separator" aria-hidden="true">—</span><label for="check-out" class="sr-only">체크아웃</label><input id="check-out" aria-label="체크아웃" type="date" required></div></div>
+        <div class="booking-field guest-fields"><div class="fixed-room"><span>객실</span><strong>1</strong></div><label for="adults">성인<input id="adults" type="number" min="1" max="8" required></label><label for="children">어린이<input id="children" type="number" min="0" max="6" required></label></div>
+        <div class="booking-field form-row budget-purpose"><label for="budget">1박 최대 예산 <span class="field-unit">원</span><input id="budget" type="number" min="10000" max="5000000" step="10000" required></label><label for="purpose">여행 목적<select id="purpose"><option value="unspecified">선택하지 않음</option><option value="family">가족 여행</option><option value="business">출장</option><option value="anniversary">기념일</option><option value="relax">휴식</option></select></label></div>
+        <div class="booking-field pet-field"><label for="pet">반려동물 동반</label><select id="pet"><option value="unknown">아직 정하지 않았어요</option><option value="no">동반하지 않아요</option><option value="yes">함께 가요</option></select><div class="form-row" id="pet-details" hidden><label for="pet-weight">최대 무게 (kg)<input id="pet-weight" type="number" min="0.1" max="100" step="0.1"></label><label for="pet-count">마릿수<input id="pet-count" type="number" min="1" max="5"></label></div></div>
+        <div class="booking-submit"><button class="primary" id="recommend-button" type="submit" disabled>나에게 맞는 객실 찾기 <span aria-hidden="true">→</span></button><p>체험용 추천 서비스 · 실제 예약은 진행되지 않습니다.</p></div>
+      </form>
+    </aside>
+    <a class="hero-scroll" href="#results-area" aria-label="추천 결과로 이동">SCROLL <span aria-hidden="true">↓</span></a>
+  </section>
+  <div class="customer-demo"><div class="demo-selector"><span class="demo-label">맞춤 추천 체험</span><label class="sr-only" for="customer-scenario">체험 고객 선택</label><select id="customer-scenario" aria-label="체험 고객 선택" disabled><option>고객 정보 불러오는 중</option></select></div><span id="customer-context"></span><span class="demo-caption">SYNTHETIC DATA</span></div>
+  <section class="customer-results content-width" id="results-area" aria-live="polite" aria-busy="true">
+    <div class="section-top"><div><p class="section-eyebrow">SELECTED FOR YOUR JOURNEY</p><h2>Stays for You</h2><p class="section-subtitle">당신에게 어울리는 머무름 <span id="result-count"></span></p></div><a href="#booking-panel" class="text-link">검색 조건 변경 <span aria-hidden="true">↗</span></a></div>
+    <p id="result-summary" class="muted">여행에 어울리는 객실을 찾고 있습니다.</p><div id="question-area"></div><div id="recommendations" class="recommendations"></div>
+    <p class="customer-disclaimer">상품·가격·반려동물 정책은 합성 데이터로 구성된 체험용 예시입니다. 사진은 롯데호텔 디자인 참고 이미지이며, 추천 상품의 실제 객실을 나타내지 않습니다.</p>
+  </section>
+  <section class="journey-guide" id="journey-guide"><div class="content-width guide-inner"><div><p class="section-eyebrow">A MORE PERSONAL JOURNEY</p><h2>Every Stay Has a Story</h2><p class="guide-intro">흩어진 관심이,<br>나를 위한 여행이 되는 순간.</p></div><div class="guide-steps"><article><span>01</span><div><h3>여행을 알려주세요</h3><p>여행지와 날짜, 함께하는 사람을 선택하세요.<br>예산과 동반 조건까지 꼼꼼하게 확인합니다.</p></div></article><article><span>02</span><div><h3>나의 취향을 만나보세요</h3><p>동의한 관심 정보와 여행 조건을 연결해<br>객실과 패키지를 추천하고 이유를 알려드립니다.</p></div></article><article><span>03</span><div><h3>마음에 드는 머무름을 저장하세요</h3><p>추천 카드의 관심 저장을 눌러보세요.<br>새로운 고객도 여행 조건만으로 시작할 수 있어요.</p></div></article></div></div></section>
+  <section class="experiences content-width" id="experiences"><div class="section-top"><div><p class="section-eyebrow">MOMENTS THAT MATTER</p><h2>Eat, Play, Relax</h2><p class="section-subtitle">여행의 순간마다, 나다운 선택</p></div><a href="#booking-panel" class="text-link">나의 여행 찾기 <span aria-hidden="true">↗</span></a></div><div class="experience-grid"><a href="#booking-panel" data-purpose="anniversary"><img loading="lazy" src="/static/assets/lotte/250113-02-2000-mai-LTSE.webp" alt="여유로운 아침 식사, 디자인 참고 이미지"><div><small>DINING &amp; CELEBRATION</small><h3>소중한 날의 여유</h3><span>기념일 여행 찾기 →</span></div></a><a href="#booking-panel" data-purpose="relax"><img loading="lazy" src="/static/assets/lotte/180711-10-2000-fac-seoul-hotel.jpg.thumb.768.768.webp" alt="호텔 수영장, 디자인 참고 이미지"><div><small>WELLNESS &amp; REST</small><h3>온전한 쉼의 시간</h3><span>휴식 여행 찾기 →</span></div></a></div></section>
+</main>
+<footer class="customer-footer"><div class="content-width"><div class="footer-top"><a class="brand" href="#home"><span class="brand-emblem" aria-hidden="true">S</span><span>STAYGRAPH<small>PERSONAL STAYS &amp; EXPERIENCES</small></span></a><a href="/admin">관리자 페이지 ↗</a></div><p>LOTTE AX CHALLENGE 2026 · 맞춤 호텔 추천 프로토타입</p><p>본 화면은 체험용 서비스입니다. 공식 호텔 예약 및 결제는 제공하지 않습니다.</p><div class="footer-bottom"><span>© 2026 StayGraph. Your stay, thoughtfully connected.</span><a href="https://www.lottehotel.com/seoul-grand/ko" target="_blank" rel="noopener noreferrer">디자인 참고 · 더그랜드롯데 서울 ↗</a></div></div></footer>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>
