@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#242322"><title>StayGraph 관리자 · 온톨로지 편집기</title><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/hotel-base.css"><link rel="stylesheet" href="/static/editor.css"><link rel="stylesheet" href="/static/admin-theme.css"><link rel="stylesheet" href="/static/admin-site.css"><script type="module" src="/static/app.js"></script><link rel="stylesheet" href="/static/graphrag.css"><script src="/static/graphrag.js" defer></script></head>
+<body class="admin-page">
+<a class="admin-skip" href="#workspace">관리 작업 바로가기</a>
+<div class="admin-masthead">
+  <header class="admin-site-header">
+    <div class="admin-header-top"><a class="site-brand" href="/" aria-label="StayGraph 고객 홈"><span class="site-emblem" aria-hidden="true">S</span><span>STAYGRAPH<small>PERSONAL STAYS &amp; EXPERIENCES</small></span></a><div class="admin-utilities"><span>LOTTE AX CHALLENGE 2026</span><a href="/">고객 사이트 보기 ↗</a><span class="admin-locale">한국어 &nbsp; · &nbsp; KRW</span></div></div>
+    <div class="admin-header-bottom"><span>좋은 머무름을 만드는 사람들</span><span>STAYGRAPH MANAGEMENT</span><span class="admin-mode">관리자 워크스페이스</span></div>
+  </header>
+  <section class="admin-hero" aria-label="StayGraph 관리자 소개"><img src="/static/assets/lotte/hero-room.webp" alt="" fetchpriority="high"><div class="admin-hero-shade"></div><div class="admin-hero-copy"><p>THOUGHTFUL CONNECTIONS, EXCEPTIONAL STAYS</p><h1>좋은 머무름을 만드는 연결.</h1><span>고객의 관심에서 시작해, 특별한 여행의 경험으로.</span></div><a class="admin-hero-card" href="#workspace"><span>YOUR WORKSPACE</span><strong>취향을 연결하고,<br>여행의 경험을 설계하세요.</strong><span class="admin-card-link">관리 작업 시작하기 <b aria-hidden="true">↓</b></span></a></section>
+</div>
+<nav class="admin-navigation" aria-label="관리자 메뉴"><div><button class="nav-item active" data-tab="ontology" aria-pressed="true" aria-controls="ontology"><span>01</span> 온톨로지 관리</button><button class="nav-item" data-tab="recommend" aria-pressed="false" aria-controls="recommend"><span>02</span> 추천 미리보기</button><button class="nav-item" data-tab="data" aria-pressed="false" aria-controls="data"><span>03</span> 데이터 통합</button><button class="nav-item" data-tab="evaluation" aria-pressed="false" aria-controls="evaluation"><span>04</span> 모델 평가</button></div></nav>
+<main class="admin-main" id="workspace">
+  <header class="topbar"><div><a class="breadcrumb" href="/">홈</a><span class="slash">/</span><span class="breadcrumb">관리자</span><span class="slash">/</span><span id="page-title">온톨로지 관리</span></div><span class="admin-data-label"><i></i> 합성 데이터 체험</span></header>
+  <section id="recommend" class="tab-page active">
+    <div class="page-heading"><div><div class="eyebrow">CONNECTED SIGNALS, PERSONAL STAYS</div><h2 class="workspace-title">Curated Stays</h2><p>고객을 이해하는 연결, 여행에 맞는 추천.<br>관측된 정보만 연결하고 추천의 이유까지 확인하세요.</p></div><div class="heading-index">02<span>RECOMMEND</span></div></div>
+    <div class="scenario-bar" id="scenarios" aria-label="고객 시나리오"></div>
+    <div class="studio-grid">
+      <section class="panel controls"><div class="panel-heading"><h2>이번 여행의 조건</h2><span class="small-label">BOOKING CONTEXT</span></div>
+        <form id="booking-form">
+          <label>여행 지역<select id="region"><option>서울</option><option>부산</option><option>제주</option><option>속초</option></select></label>
+          <div class="form-row"><label>체크인<input id="check-in" type="date" required></label><label>체크아웃<input id="check-out" type="date" required></label></div>
+          <div class="form-row"><label>성인<input id="adults" type="number" min="1" max="8" required></label><label>어린이<input id="children" type="number" min="0" max="6" required></label></div>
+          <label>1박 최대 예산 <span class="input-unit">원 · 객실 1개 기준</span><input id="budget" type="number" min="10000" max="5000000" step="10000" required></label>
+          <label>여행 목적<select id="purpose"><option value="unspecified">선택하지 않음</option><option value="family">가족 여행</option><option value="business">출장</option><option value="anniversary">기념일</option><option value="relax">휴식</option></select></label>
+          <label>반려동물 동반<select id="pet"><option value="unknown">아직 확인하지 않음</option><option value="no">동반하지 않음</option><option value="yes">동반함</option></select></label>
+          <div class="form-row" id="pet-details" hidden><label>최대 무게 (kg)<input id="pet-weight" type="number" min="0.1" max="100" step="0.1"></label><label>마릿수<input id="pet-count" type="number" min="1" max="5"></label></div>
+          <div class="field-divider"></div><div class="field-title">사용할 데이터 출처 <button type="button" class="text-button" id="sources-none">이력 없이 보기</button></div><div id="source-toggles" class="source-toggles"></div>
+          <label class="checkbox-line"><input id="aggregate" type="checkbox"> 익명 집계 선호 참고</label>
+          <label>추천 방식<select id="ranking"><option value="hybrid">관계형 GNN + 콘텐츠</option><option value="content">콘텐츠 기반</option><option value="popularity">인기순 기준선</option></select></label>
+          <button class="primary" id="recommend-button" type="submit">맞춤 추천 실행 <span>↗</span></button>
+        </form><p class="control-note">미관측 정보는 부정적 선호로 취급하지 않습니다.</p>
+      </section>
+      <div class="main-results" id="results-area" aria-live="polite">
+        <div class="metrics" id="metrics"></div>
+        <section class="panel graph-panel"><div class="panel-heading"><div><div class="eyebrow">LIVE ONTOLOGY</div><h2>추천이 만들어지는 연결</h2></div><div class="legend"><span><i class="line active"></i>활성</span><span><i class="line"></i>미사용</span></div></div><div class="graph-scroll"><svg id="graph" viewBox="0 0 1000 430" role="img" aria-label="고객 정보와 선호, 추천 상품을 연결하는 그래프"></svg></div><div id="graph-detail" class="graph-caption">노드를 선택하면 연결 정보를 확인할 수 있습니다.</div></section>
+        <div id="question-area"></div>
+        <div class="results-heading"><div><span class="eyebrow">CURATED FOR THIS STAY</span><h2>추천 객실 & 패키지 <span id="result-count"></span></h2></div><button id="download" class="secondary" type="button">결과 JSON ↓</button></div>
+        <div id="model-note" class="model-note"></div><div id="recommendations" class="recommendations"></div><p class="image-reference-note">사진은 호텔 디자인 참고 이미지이며 추천 상품의 실제 객실을 나타내지 않습니다.</p>
+        <details class="panel exclusions"><summary>후보 제외 사유 <span id="exclusion-count"></span></summary><div id="exclusions"></div></details>
+      </div>
+    </div>
+  </section>
+  <section id="data" class="tab-page"><div class="page-heading"><div><div class="eyebrow">FROM FRAGMENTS TO A PROFILE</div><h2 class="workspace-title">Connected Insights</h2><p>서로 다른 기록, 하나의 공통 언어.<br>검증된 고객 연결과 이용 권한을 거친 기록만 추천에 반영합니다.</p></div><div class="heading-index">03<span>DATA</span></div></div><div class="pipeline-flow"><span>원천 기록</span><b>→</b><span>스키마 표준화</span><b>→</b><span>식별·동의 검증</span><b>→</b><span>의미 관계 연결</span></div><div class="two-columns"><section class="panel padded"><h2>원천 데이터 변환 미리보기</h2><label>출처<select id="ingest-source"></select></label><p class="muted">합성 샘플을 수정해 누락·중복·식별 오류를 확인할 수 있습니다. 미리보기는 데이터를 저장하지 않습니다.</p><textarea id="raw-data" spellcheck="false" aria-label="원천 데이터 JSON"></textarea><button id="ingest-preview" class="primary">변환·검증 실행 ↗</button></section><section class="panel padded"><h2>표준화 결과</h2><div id="ingest-summary" class="muted">왼쪽의 샘플을 변환해보세요.</div><pre id="ingest-result"></pre></section></div></section>
+  <section id="ontology" class="tab-page"><div class="admin-heading"><div><div class="eyebrow">DESIGN THE CONNECTIONS</div><h2 class="workspace-title">Ontology Studio</h2><p>관계를 그리는 작업실.<br>블록을 놓고, 연결하고, 고객의 추천에 반영하세요.</p></div><a class="admin-customer-link" href="/">고객 화면에서 확인하기 <span aria-hidden="true">↗</span></a></div><div id="ontology-editor"></div></section>
+  <section id="evaluation" class="tab-page"><div class="page-heading"><div><div class="eyebrow">MEASURE BEFORE YOU CLAIM</div><h2 class="workspace-title">Quality &amp; Confidence</h2><p>데이터가 줄어도, 검증은 이어집니다.<br>동일한 합성 평가셋에서 출처 가용성과 추천 방식을 비교합니다.</p></div><div class="heading-index">04<span>EVALUATION</span></div></div><div class="notice">이 결과는 합성 데이터의 규칙에 대한 적합도입니다. 실제 고객 추천 정확도나 예약 전환 향상을 의미하지 않습니다.</div><section class="panel padded"><div id="evaluation-summary"></div><div id="evaluation-table"></div></section></section>
+</main>
+<footer class="admin-site-footer"><div><a class="site-brand" href="/"><span class="site-emblem" aria-hidden="true">S</span><span>STAYGRAPH<small>PERSONAL STAYS &amp; EXPERIENCES</small></span></a><a href="/">고객 사이트로 이동 ↗</a></div><p>LOTTE AX CHALLENGE 2026 · 고객 데이터 통합 및 맞춤 추천</p><p>합성 데이터 체험 · 실시간 가격·재고 미연동 · 실제 예약·결제 없음</p></footer><div id="toast" role="status" hidden></div>
+</body></html>
