@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "sandbox": "allow-scripts (opaque origin)",
+  "external_requests": [],
+  "javascript_errors": [],
+  "content_engine_parity": [
+    "family",
+    "business",
+    "anniversary",
+    "new",
+    "pet"
+  ],
+  "checks": [
+    "customer recommendations",
+    "pet confirmation and policy filtering",
+    "interest save",
+    "palette drag and drop",
+    "port drag connection",
+    "relation properties",
+    "validation and session save",
+    "saved relation changes recommendation profile",
+    "switching views retains edits",
+    "node and relation deletion",
+    "undo",
+    "reset",
+    "mobile layout",
+    "reload initializes session"
+  ]
+}
