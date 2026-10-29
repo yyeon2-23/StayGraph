@@ -1,0 +1,292 @@
+{
+  "request_id": "52dd7b97-79d8-4623-a416-792664454a4e",
+  "product_id": "world_room_2_package",
+  "product_name": "프리미어 조식 패키지",
+  "question": "이 상품을 추천한 이유와 이용 조건을 알려주세요.",
+  "answer": "이번 여행의 가족·키즈 조건과 일치. [D1]\n\n이번 여행의 액티비티 조건과 일치. [D2]\n\n롯데호텔의 조식 이용 신호와 연결. [D3]\n\n2박 숙박 총액은 740,000원입니다. 합성 카탈로그로 계산한 체험 요금이며 실시간 판매가가 아닙니다. [D4]\n\n상품 정원은 최대 4명입니다. 이번 요청은 성인 2명, 어린이 2명이며 정원 검사를 통과했습니다. [D5]\n\n카탈로그에 명시된 구성: 조식 (기재 수량 2). 선호 특성만으로 조식·시설 이용이 무료 제공된다고 단정하지 않습니다. [D6]",
+  "citations": [
+    {
+      "id": "D1",
+      "topic": "reason",
+      "text": "이번 여행의 가족·키즈 조건과 일치.",
+      "source": "현재 추천의 검증된 입력",
+      "source_ref": "recommendation:52dd7b97-79d8-4623-a416-792664454a4e",
+      "path": [
+        "이번 여행 조건",
+        "가족·키즈",
+        "프리미어 조식 패키지",
+        "D1"
+      ],
+      "version": "3ba91c6afe02",
+      "synthetic_only": true
+    },
+    {
+      "id": "D2",
+      "topic": "reason",
+      "text": "이번 여행의 액티비티 조건과 일치.",
+      "source": "현재 추천의 검증된 입력",
+      "source_ref": "recommendation:52dd7b97-79d8-4623-a416-792664454a4e",
+      "path": [
+        "이번 여행 조건",
+        "액티비티",
+        "프리미어 조식 패키지",
+        "D2"
+      ],
+      "version": "3ba91c6afe02",
+      "synthetic_only": true
+    },
+    {
+      "id": "D3",
+      "topic": "reason",
+      "text": "롯데호텔의 조식 이용 신호와 연결.",
+      "source": "현재 추천의 검증된 입력",
+      "source_ref": "recommendation:52dd7b97-79d8-4623-a416-792664454a4e",
+      "path": [
+        "롯데호텔",
+        "조식",
+        "프리미어 조식 패키지",
+        "D3"
+      ],
+      "version": "3ba91c6afe02",
+      "synthetic_only": true
+    },
+    {
+      "id": "D4",
+      "topic": "price",
+      "text": "2박 숙박 총액은 740,000원입니다. 합성 카탈로그로 계산한 체험 요금이며 실시간 판매가가 아닙니다.",
+      "source": "추천 엔진의 요금 계산",
+      "source_ref": "catalog.json#world_room_2_package",
+      "path": [
+        "프리미어 조식 패키지",
+        "계산 요금",
+        "D4"
+      ],
+      "version": "3ba91c6afe02",
+      "synthetic_only": true
+    },
+    {
+      "id": "D5",
+      "topic": "capacity",
+      "text": "상품 정원은 최대 4명입니다. 이번 요청은 성인 2명, 어린이 2명이며 정원 검사를 통과했습니다.",
+      "source": "합성 상품 카탈로그·여행 조건",
+      "source_ref": "catalog.json#world_room_2_package",
+      "path": [
+        "프리미어 조식 패키지",
+        "정원",
+        "D5"
+      ],
+      "version": "3ba91c6afe02",
+      "synthetic_only": true
+    },
+    {
+      "id": "D6",
+      "topic": "benefit",
+      "text": "카탈로그에 명시된 구성: 조식 (기재 수량 2). 선호 특성만으로 조식·시설 이용이 무료 제공된다고 단정하지 않습니다.",
+      "source": "합성 상품 카탈로그",
+      "source_ref": "catalog.json#world_room_2_package",
+      "path": [
+        "프리미어 조식 패키지",
+        "제공 구성",
+        "D6"
+      ],
+      "version": "3ba91c6afe02",
+      "synthetic_only": true
+    }
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "world_room_2_package",
+        "label": "프리미어 조식 패키지",
+        "type": "product"
+      },
+      {
+        "id": "world_room_2_package:reason",
+        "label": "추천 근거",
+        "type": "fact"
+      },
+      {
+        "id": "D1",
+        "label": "D1",
+        "type": "document"
+      },
+      {
+        "id": "feature:family",
+        "label": "가족·키즈",
+        "type": "preference"
+      },
+      {
+        "id": "source:context",
+        "label": "이번 여행 조건",
+        "type": "source"
+      },
+      {
+        "id": "D2",
+        "label": "D2",
+        "type": "document"
+      },
+      {
+        "id": "feature:leisure",
+        "label": "액티비티",
+        "type": "preference"
+      },
+      {
+        "id": "D3",
+        "label": "D3",
+        "type": "document"
+      },
+      {
+        "id": "feature:breakfast",
+        "label": "조식",
+        "type": "preference"
+      },
+      {
+        "id": "source:hotel",
+        "label": "롯데호텔",
+        "type": "source"
+      },
+      {
+        "id": "world_room_2_package:price",
+        "label": "계산 요금",
+        "type": "fact"
+      },
+      {
+        "id": "D4",
+        "label": "D4",
+        "type": "document"
+      },
+      {
+        "id": "world_room_2_package:capacity",
+        "label": "정원",
+        "type": "fact"
+      },
+      {
+        "id": "D5",
+        "label": "D5",
+        "type": "document"
+      },
+      {
+        "id": "world_room_2_package:benefit",
+        "label": "제공 구성",
+        "type": "fact"
+      },
+      {
+        "id": "D6",
+        "label": "D6",
+        "type": "document"
+      }
+    ],
+    "edges": [
+      {
+        "source": "world_room_2_package",
+        "target": "world_room_2_package:reason",
+        "label": "연결 정보"
+      },
+      {
+        "source": "world_room_2_package:reason",
+        "target": "D1",
+        "label": "원문 근거"
+      },
+      {
+        "source": "source:context",
+        "target": "feature:family",
+        "label": "사용된 입력"
+      },
+      {
+        "source": "feature:family",
+        "target": "world_room_2_package",
+        "label": "상품 특성 연결"
+      },
+      {
+        "source": "feature:family",
+        "target": "D1",
+        "label": "근거 문장"
+      },
+      {
+        "source": "world_room_2_package:reason",
+        "target": "D2",
+        "label": "원문 근거"
+      },
+      {
+        "source": "source:context",
+        "target": "feature:leisure",
+        "label": "사용된 입력"
+      },
+      {
+        "source": "feature:leisure",
+        "target": "world_room_2_package",
+        "label": "상품 특성 연결"
+      },
+      {
+        "source": "feature:leisure",
+        "target": "D2",
+        "label": "근거 문장"
+      },
+      {
+        "source": "world_room_2_package:reason",
+        "target": "D3",
+        "label": "원문 근거"
+      },
+      {
+        "source": "source:hotel",
+        "target": "feature:breakfast",
+        "label": "사용된 입력"
+      },
+      {
+        "source": "feature:breakfast",
+        "target": "world_room_2_package",
+        "label": "상품 특성 연결"
+      },
+      {
+        "source": "feature:breakfast",
+        "target": "D3",
+        "label": "근거 문장"
+      },
+      {
+        "source": "world_room_2_package",
+        "target": "world_room_2_package:price",
+        "label": "연결 정보"
+      },
+      {
+        "source": "world_room_2_package:price",
+        "target": "D4",
+        "label": "원문 근거"
+      },
+      {
+        "source": "world_room_2_package",
+        "target": "world_room_2_package:capacity",
+        "label": "연결 정보"
+      },
+      {
+        "source": "world_room_2_package:capacity",
+        "target": "D5",
+        "label": "원문 근거"
+      },
+      {
+        "source": "world_room_2_package",
+        "target": "world_room_2_package:benefit",
+        "label": "연결 정보"
+      },
+      {
+        "source": "world_room_2_package:benefit",
+        "target": "D6",
+        "label": "원문 근거"
+      }
+    ]
+  },
+  "generation": {
+    "mode": "local_llm_grounded_extract",
+    "model": "qwen2.5:1.5b-instruct",
+    "fallback_reason": null
+  },
+  "retrieval": {
+    "method": "product_scoped_two_hop_graph_and_topic_match",
+    "candidate_count": 8,
+    "selected_count": 6
+  },
+  "insufficient_evidence": false,
+  "ranking_unchanged": true,
+  "ontology_version": 1,
+  "synthetic_only": true,
+  "latency_ms": 4870.97
+}
