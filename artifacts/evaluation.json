@@ -1,0 +1,105 @@
+{
+  "synthetic_only": true,
+  "evaluated_at": "2026-11-02T03:34:19.053275+00:00",
+  "ontology_version": 1,
+  "ontology_hash": "3fa63d2241a2c52275102235a8c5c76fa42a8daaa6abe7906ac006056f369140",
+  "seed": 42,
+  "epochs": 80,
+  "train_samples": 1800,
+  "test_samples": 500,
+  "split_method": "Independent synthetic guests with disjoint random seeds; not a longitudinal log split.",
+  "label_definition": "Single best eligible product from an independent synthetic utility function; no real bookings.",
+  "limitations": [
+    "합성 선호 생성 규칙에 대한 적합도만 측정",
+    "실제 예약 전환·고객 성능을 입증하지 않음",
+    "실제 이벤트의 시간 기반 홀드아웃 평가는 운영 로그 확보 후 필요"
+  ],
+  "initial_loss": 2.721,
+  "final_loss": 1.6442,
+  "results": [
+    {
+      "mode": "all",
+      "ranker": "popularity",
+      "samples": 500,
+      "ndcg_at_3": 0.0565,
+      "recall_at_3": 0.082
+    },
+    {
+      "mode": "all",
+      "ranker": "content",
+      "samples": 500,
+      "ndcg_at_3": 0.5598,
+      "recall_at_3": 0.69
+    },
+    {
+      "mode": "all",
+      "ranker": "hybrid",
+      "samples": 500,
+      "ndcg_at_3": 0.6079,
+      "recall_at_3": 0.736
+    },
+    {
+      "mode": "hotel_only",
+      "ranker": "popularity",
+      "samples": 500,
+      "ndcg_at_3": 0.0565,
+      "recall_at_3": 0.082
+    },
+    {
+      "mode": "hotel_only",
+      "ranker": "content",
+      "samples": 500,
+      "ndcg_at_3": 0.385,
+      "recall_at_3": 0.516
+    },
+    {
+      "mode": "hotel_only",
+      "ranker": "hybrid",
+      "samples": 500,
+      "ndcg_at_3": 0.4101,
+      "recall_at_3": 0.54
+    },
+    {
+      "mode": "members_only",
+      "ranker": "popularity",
+      "samples": 500,
+      "ndcg_at_3": 0.0565,
+      "recall_at_3": 0.082
+    },
+    {
+      "mode": "members_only",
+      "ranker": "content",
+      "samples": 500,
+      "ndcg_at_3": 0.3809,
+      "recall_at_3": 0.478
+    },
+    {
+      "mode": "members_only",
+      "ranker": "hybrid",
+      "samples": 500,
+      "ndcg_at_3": 0.4118,
+      "recall_at_3": 0.516
+    },
+    {
+      "mode": "cold_start",
+      "ranker": "popularity",
+      "samples": 500,
+      "ndcg_at_3": 0.0565,
+      "recall_at_3": 0.082
+    },
+    {
+      "mode": "cold_start",
+      "ranker": "content",
+      "samples": 500,
+      "ndcg_at_3": 0.2389,
+      "recall_at_3": 0.322
+    },
+    {
+      "mode": "cold_start",
+      "ranker": "hybrid",
+      "samples": 500,
+      "ndcg_at_3": 0.2389,
+      "recall_at_3": 0.322
+    }
+  ]
+}
