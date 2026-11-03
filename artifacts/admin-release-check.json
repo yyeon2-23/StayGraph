@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:8766/admin",
+  "exe": "StayGraph.exe",
+  "model_loaded": true,
+  "tabs": [
+    "ontology",
+    "recommend",
+    "data",
+    "evaluation"
+  ],
+  "desktop_and_mobile": true,
+  "javascript_errors": []
+}

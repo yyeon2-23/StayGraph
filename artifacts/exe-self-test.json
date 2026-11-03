@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "frozen": true,
+  "checks": [
+    "bundled desktop window runtime",
+    "trained model without external Python or PyTorch",
+    "customer, admin, photograph and font resources",
+    "five customer scenarios and trained ranking",
+    "GraphRAG retrieval, cited answer and unchanged ranking",
+    "pet policy and interest save",
+    "graph validation, save and on-disk persistence",
+    "clean server shutdown"
+  ]
+}

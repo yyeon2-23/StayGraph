@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "cases": 12,
+  "maximum_absolute_error": 2.86102294921875e-06,
+  "weights_source": "ranker.pt",
+  "output": "ranker.npz"
+}

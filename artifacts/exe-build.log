@@ -1,0 +1,119 @@
+294 INFO: PyInstaller: 6.21.0, contrib hooks: 2026.6
+294 INFO: Python: 3.11.0
+321 INFO: Platform: Windows-10-10.0.26300-SP0
+321 INFO: Python environment: C:\Python311
+332 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\Owner\\OneDrive - Sejong University\\바탕 화면\\mm\\StayGraph',
+ 'C:\\Python311\\python311.zip',
+ 'C:\\Python311\\Lib',
+ 'C:\\Python311\\DLLs',
+ 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages',
+ 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\win32',
+ 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\win32\\lib',
+ 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\pythonwin',
+ 'C:\\Python311',
+ 'C:\\Python311\\Lib\\site-packages',
+ 'C:\\Python311\\Lib\\site-packages\\win32',
+ 'C:\\Python311\\Lib\\site-packages\\win32\\lib',
+ 'C:\\Python311\\Lib\\site-packages\\Pythonwin',
+ 'C:\\Users\\Owner\\OneDrive - Sejong University\\바탕 화면\\mm\\StayGraph']
+963 INFO: Appending 'datas' from .spec
+982 INFO: checking Analysis
+1028 INFO: Building because excludes changed
+1029 INFO: Looking for Python shared library...
+1029 INFO: Using Python shared library: C:\Python311\python311.dll
+1029 INFO: Running Analysis Analysis-00.toc
+1029 INFO: Target bytecode optimization level: 0
+1029 INFO: Initializing module dependency graph...
+1032 INFO: Initializing module graph hook caches...
+1180 INFO: Analyzing modules for base_library.zip ...
+2863 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+2982 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+4420 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+4980 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+8190 INFO: Caching module dependency graph...
+8238 INFO: Analyzing C:\Users\Owner\OneDrive - Sejong University\바탕 화면\mm\StayGraph\launcher.py
+8280 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+8399 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+8687 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+9201 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+10671 INFO: Processing standard module hook 'hook-pydantic.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+11370 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+11375 INFO: SetuptoolsInfo: initializing cached setuptools info...
+13354 INFO: Processing standard module hook 'hook-rich.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+14073 INFO: Processing standard module hook 'hook-pygments.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+17679 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+17830 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+18276 INFO: Processing standard module hook 'hook-zmq.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+19390 INFO: Processing standard module hook 'hook-pycparser.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+19972 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+19975 INFO: Processing pre-find-module-path hook 'hook-distutils.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+21305 INFO: Processing standard module hook 'hook-distutils.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+21365 INFO: Processing standard module hook 'hook-_osx_support.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+21468 INFO: Processing standard module hook 'hook-distutils.util.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+23656 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+23692 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+25914 INFO: Processing standard module hook 'hook-psutil.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+27913 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+29413 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+29442 INFO: Processing standard module hook 'hook-importlib_metadata.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+29566 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+29894 INFO: Processing standard module hook 'hook-zoneinfo.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+31777 INFO: Processing standard module hook 'hook-anyio.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+34621 INFO: Processing standard module hook 'hook-sqlite3.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+35225 INFO: Processing standard module hook 'hook-uvicorn.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+37542 INFO: Processing standard module hook 'hook-websockets.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+39489 INFO: Processing standard module hook 'hook-cryptography.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+41213 INFO: hook-cryptography: cryptography does not seem to be using dynamically linked OpenSSL.
+42167 INFO: Processing standard module hook 'hook-bcrypt.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+44836 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+44841 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+45374 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+45424 INFO: Analyzing hidden import 'uvicorn.loops.asyncio'
+45436 INFO: Analyzing hidden import 'uvicorn.lifespan.on'
+45452 INFO: Analyzing hidden import 'pydantic._internal._std_types'
+45452 ERROR: Hidden import 'pydantic._internal._std_types' not found
+45452 INFO: Processing module hooks (post-graph stage)...
+45944 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+46466 INFO: Processing standard module hook 'hook-gevent.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+54572 INFO: Processing standard module hook 'hook-zope.interface.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+55688 WARNING: Hidden import "setuptools._distutils" not found!
+56376 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+56691 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+65644 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks'
+65646 INFO: Processing standard module hook 'hook-tzdata.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+66525 INFO: Performing binary vs. data reclassification (1709 entries)
+77962 INFO: Looking for ctypes DLLs
+78108 INFO: Analyzing run-time hooks ...
+78115 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks\\rthooks'
+78137 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks\\rthooks'
+78156 INFO: Including run-time hook 'pyi_rth_cryptography_openssl.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+78172 INFO: Including run-time hook 'pyi_rth_traitlets.py' from 'C:\\Python311\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+78188 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks\\rthooks'
+78204 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\PyInstaller\\hooks\\rthooks'
+78275 INFO: Creating base_library.zip...
+78292 INFO: Looking for dynamic libraries
+78299 WARNING: get_package_paths - package pywin32_system32 has multiple paths (['C:\\Users\\Owner\\AppData\\Roaming\\Python\\Python311\\site-packages\\pywin32_system32', 'C:\\Python311\\Lib\\site-packages\\pywin32_system32']); returning only first one!
+83110 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Python311\\Lib\\site-packages\\numpy.libs']
+83110 INFO: Extra DLL search directories (PATH): []
+84710 INFO: Warnings written to C:\Users\Owner\OneDrive - Sejong University\바탕 화면\mm\StayGraph\.build-exe\StayGraph\warn-StayGraph.txt
+84869 INFO: Graph cross-reference written to C:\Users\Owner\OneDrive - Sejong University\바탕 화면\mm\StayGraph\.build-exe\StayGraph\xref-StayGraph.html
+84972 INFO: checking PYZ
+84999 INFO: Building because toc changed
+84999 INFO: Building PYZ (ZlibArchive) C:\Users\Owner\OneDrive - Sejong University\바탕 화면\mm\StayGraph\.build-exe\StayGraph\PYZ-00.pyz
+86240 INFO: Building PYZ (ZlibArchive) C:\Users\Owner\OneDrive - Sejong University\바탕 화면\mm\StayGraph\.build-exe\StayGraph\PYZ-00.pyz completed successfully.
+86291 INFO: checking PKG
+86328 INFO: Building because toc changed
+86328 INFO: Building PKG (CArchive) StayGraph.pkg
+95673 INFO: Building PKG (CArchive) StayGraph.pkg completed successfully.
+95700 INFO: Bootloader C:\Users\Owner\AppData\Roaming\Python\Python311\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+95700 INFO: checking EXE
+95769 INFO: Building because toc changed
+95769 INFO: Building EXE from EXE-00.toc
+95770 INFO: Copying bootloader EXE to C:\Users\Owner\OneDrive - Sejong University\바탕 화면\mm\StayGraph\.build-exe\release\StayGraph.exe
+95911 INFO: Copying 0 resources to EXE
+95911 INFO: Embedding manifest in EXE
+95990 INFO: Appending PKG archive to EXE
+96270 INFO: Fixing EXE headers
+96806 INFO: Building EXE from EXE-00.toc completed successfully.
+96827 INFO: Build complete! The results are available in: C:\Users\Owner\OneDrive - Sejong University\바탕 화면\mm\StayGraph\.build-exe\release

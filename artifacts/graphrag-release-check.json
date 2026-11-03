@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:8766",
+  "frozen_exe": "StayGraph.exe",
+  "generation": {
+    "mode": "local_llm_grounded_extract",
+    "model": "qwen2.5:1.5b-instruct",
+    "fallback_reason": null
+  },
+  "retrieval": {
+    "method": "product_scoped_two_hop_graph_and_topic_match",
+    "candidate_count": 8,
+    "selected_count": 6
+  },
+  "ranking_unchanged": true,
+  "latency_ms": 4870.97,
+  "javascript_errors": []
+}
