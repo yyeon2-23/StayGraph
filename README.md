@@ -1,14 +1,76 @@
 # StayGraph · LOTTE AX CHALLENGE 2026
 
-노션의 롯데호텔 과제 5 기획을 실행 가능한 로컬 프로토타입으로 구현했습니다. 분산 고객 데이터 표준화 → 이용 권한 검증 → 온톨로지 관계 연결 → 필수조건 검사 → 개인화 추천 → 근거 그래프 → 피드백 저장까지 동작합니다.
+롯데 계열사에 흩어진 고객 신호(호텔·멤버스·쇼핑·테마파크)를 하나의 온톨로지로 연결해, 여행 조건에 맞는 호텔 객실·패키지를 추천하고 **추천 근거를 원문 그대로 보여 주는** 개인화 추천 서비스 프로토타입입니다. 롯데호텔 과제 5를 위해 만들었습니다.
+
+<p align="center">
+  <img src="artifacts/customer-hero-preview.png" alt="StayGraph 고객 첫 화면" width="900">
+</p>
+
+| 항목 | 내용 |
+|---|---|
+| 공모전 | LOTTE AX CHALLENGE 2026 · 롯데호텔 과제 5 |
+| 공모전 일정 | 예선 접수 2026.10.28 ~ 11.04 · 본선 2026.11.24 ~ 11.25 |
+| 형태 | 로컬에서 실행하는 웹 프로토타입 (고객 화면 + 관리자 화면), Windows 실행 파일 |
+| 사용 기술 | Python, FastAPI, Pydantic, PyTorch(학습)·NumPy(실행 파일 추론), SQLite, Vanilla JS·SVG, Ollama(선택), PyInstaller |
+| 데이터 | 전부 합성 데이터 (7개 호텔, 객실 14개·패키지 14개, 고객 시나리오 5개) |
 
 **고객·가격·재고·시설·반려동물 정책·상품명·학습 레이블은 모두 합성 데이터입니다.** 호텔 이름만 사례 구분용으로 사용하며 실제 판매 상품이나 정책을 나타내지 않습니다. 실제 예약과 결제는 실행하지 않습니다.
+
+## 화면 미리보기
+
+| 추천 근거 살펴보기 (GraphRAG) | 관리자 · 온톨로지 편집기 |
+|---|---|
+| <img src="artifacts/graphrag-customer.png" alt="추천 근거 살펴보기" width="440"> | <img src="artifacts/admin-ontology-release.png" alt="온톨로지 편집기" width="440"> |
+| 추천 상품을 시작점으로 조건·정책·근거 문장을 찾아 인용합니다. | 출처 블록과 선호 블록을 끌어 놓고 연결해 추천 규칙을 바꿉니다. |
+
+| 관리자 · 추천 미리보기 | 관리자 · 모델 평가 |
+|---|---|
+| <img src="artifacts/admin-recommend-release.png" alt="추천 미리보기" width="440"> | <img src="artifacts/admin-evaluation-release.png" alt="모델 평가" width="440"> |
+| 5개 고객 시나리오의 추천 결과, 제외 사유, 활성 관계 그래프 | 출처 조건별 NDCG@3·Recall@3 비교 |
+
+<details>
+<summary><strong>모바일·태블릿 화면 펼치기</strong></summary>
+
+| 고객 모바일 | 추천 근거 모바일 | 관리자 모바일 | 태블릿 |
+|---|---|---|---|
+| <img src="artifacts/customer-mobile-preview.png" alt="고객 모바일" width="190"> | <img src="artifacts/graphrag-mobile.png" alt="추천 근거 모바일" width="190"> | <img src="artifacts/admin-mobile-release.png" alt="관리자 모바일" width="190"> | <img src="artifacts/customer-tablet-preview.png" alt="태블릿" width="260"> |
+
+</details>
+
+## 동작 구조
+
+```mermaid
+flowchart LR
+    S["계열사 원천 데이터<br/>호텔 · 멤버스 · 쇼핑 · 테마파크"] --> P["표준화 · 동의 검증<br/>중복 · 시각 · 보유기간"]
+    P --> O["온톨로지<br/>관측 행동 → 10개 선호 특성"]
+    O --> F["필수조건 필터<br/>지역 · 날짜 · 정원 · 예산 · 재고 · 반려동물"]
+    F --> R["하이브리드 랭킹<br/>0.65 × sigmoid(GNN) + 0.35 × 콘텐츠"]
+    R --> C["고객 추천 화면"]
+    R --> G["GraphRAG 근거 설명<br/>상품 → 조건·정책 → 근거 문장"]
+    A["관리자 온톨로지 편집기"] -. 검증 후 저장 .-> O
+```
+
+- 필수조건 필터는 모델보다 먼저 적용되고, 랭킹이 필터 결과를 뒤집지 못합니다.
+- 출처가 없는 고객은 그 출처를 부정 신호로 쓰지 않고 마스킹합니다. 모델이 없거나 온톨로지가 바뀌었거나 이력이 부족하면 콘텐츠 기반 추천으로 전환합니다.
+- GraphRAG의 로컬 LLM은 허용된 근거 ID를 고르기만 하고, 답변 문장은 서버가 원문에서 인용합니다. 그래서 요금·정책·순위를 지어낼 수 없습니다.
+
+## 검증 결과
+
+| 항목 | 결과 |
+|---|---|
+| 자동 테스트 | 50개 통과 ([`graphrag-unit-tests.txt`](artifacts/graphrag-unit-tests.txt)) |
+| 브라우저 검사 | 31개 항목 통과 ([`browser-check.json`](artifacts/browser-check.json)) |
+| 추천 불변성 | 가족·출장·기념일·신규·반려동물 5개 시나리오에서 GraphRAG 적용 전후 순위·점수·조건 결과가 같음 |
+| 합성 평가 · 전체 출처 | NDCG@3 0.560 → **0.608**, Recall@3 0.690 → **0.736** (콘텐츠 → GNN + 콘텐츠) |
+| 합성 평가 · 호텔만 | NDCG@3 0.385 → 0.410, Recall@3 0.516 → 0.540 |
+
+합성 평가는 학습 1,800건과 독립 평가 500건, 고정 시드 42로 측정했습니다([`evaluation.json`](artifacts/evaluation.json)). 합성 데이터의 규칙에 대한 적합도이며 실제 예약 전환이나 고객 만족 향상을 뜻하지 않습니다. 성능 차이는 하이브리드 모델에서 나온 것이고 GraphRAG 때문이 아닙니다.
 
 ## 바로 실행
 
 ### Windows 실행 파일
 
-이 폴더의 **StayGraph.exe**를 더블클릭하면 실행 관리자 창이 뜨고 고객 페이지가 자동으로 열립니다. 관리자 페이지 버튼과 종료 버튼을 제공합니다. Python을 설치할 필요가 없으며 사진·글꼴·데이터·학습 모델을 함께 포함합니다.
+실행 파일(`StayGraph.exe`, 약 46MB)은 저장소에 포함하지 않았습니다. 아래 "다시 만들려면"의 `./build-exe.ps1`로 빌드합니다. 실행 파일을 더블클릭하면 실행 관리자 창이 뜨고 고객 페이지가 자동으로 열립니다. 관리자 페이지 버튼과 종료 버튼을 제공합니다. Python을 설치할 필요가 없으며 사진·글꼴·데이터·학습 모델을 함께 포함합니다.
 
 온톨로지 편집 및 관심 저장은 실행 파일 옆 `사용자데이터/staygraph.sqlite3`에 유지됩니다. 기존 개발 서버가 사용하는 `runtime/demo.sqlite3`와 별개입니다. 로컬 주소가 사용 중이면 다른 포트를 자동으로 선택하고, 중복 실행 시 기존 고객 페이지를 엽니다.
 
@@ -18,7 +80,7 @@
 
 ### Python 개발 환경
 
-이 컴퓨터에는 필요한 실행 패키지와 CPU PyTorch가 설치되어 있습니다. 이 폴더에서 다음을 실행합니다.
+필요한 패키지와 CPU PyTorch가 설치된 Python 환경이라면 이 폴더에서 다음을 실행합니다.
 
 ```powershell
 python run.py
@@ -48,15 +110,19 @@ python -m venv .venv
 
 모델 학습 후에는 서버를 재시작하세요. 모델이나 PyTorch가 없으면 관리자 미리보기에 이유를 표시하고 콘텐츠 기반 추천을 사용합니다. API 키, 클라우드 계정, GPU는 필요하지 않습니다. Pretendard 글꼴과 사진은 프로젝트에 포함되어 있어 외부 연결 없이 표시됩니다.
 
-## 노션에서 바로 테스트
+## 설치 없이 체험하는 HTML 버전
 
-[09. StayGraph 실행 테스트](https://app.notion.com/p/40c959378b2281169c5dd1f34ec6b52e)에 설치 없이 실행할 수 있는 HTML 체험판을 넣었습니다. 프로젝트 허브 상단에서도 이동할 수 있습니다.
+외부 서버 없이 브라우저에서 바로 열리는 단일 HTML 체험판을 만들 수 있습니다. 작성자 노션의 [09. StayGraph 실행 테스트](https://app.notion.com/p/40c959378b2281169c5dd1f34ec6b52e)에 첨부해 사용했습니다(비공개 페이지일 수 있습니다).
+
+| 고객 체험 | 관리자 체험 |
+|---|---|
+| <img src="artifacts/notion-customer-preview.png" alt="HTML 체험판 고객 화면" width="440"> | <img src="artifacts/notion-admin-preview.png" alt="HTML 체험판 관리자 화면" width="440"> |
 
 - 고객 추천·검색·관심 저장과 관리자 블록·관계 드래그 편집을 한 파일에서 전환합니다.
 - 검증·저장한 관계는 이 체험 화면의 다음 추천부터 반영됩니다. 새로고침 시 초기화되며 로컬 SQLite 데이터와는 연결되지 않습니다.
 - 콘텐츠 기반 추천을 실행하며 PyTorch GNN은 실행하지 않습니다. 5가지 시나리오에서 기존 콘텐츠 엔진의 순위·요금·점수와 비교 검증했습니다.
 - HTML 내부에 사진·글꼴·합성 데이터가 포함되어 외부 요청 없이 작동합니다. 제한된 실행 환경에 맞춰 버튼 검색과 포인터 기반 블록 드래그를 적용했습니다.
-- 로컬 파일: `dist/StayGraph-Notion-Test.html`. 브라우저에서 직접 열 수도 있습니다.
+- 생성 위치: `dist/StayGraph-Notion-Test.html` (저장소에는 포함하지 않음). 브라우저에서 직접 열 수도 있습니다.
 - 재생성: `python scripts/build_notion_demo.py` (개발 도구 `fonttools`, `brotli` 필요). 결과 파일을 노션 HTML 첨부로 올린 뒤 embed 블록에 배치합니다.
 - 재검증: 로컬 개발 서버를 실행한 상태에서 `python scripts/check_notion_demo.py`. 임시 데이터베이스와 별도 브라우저 프레임을 사용합니다.
 - 검증 기록: `artifacts/notion-browser-check.json` 및 `notion-customer-preview.png`, `notion-admin-preview.png`.
@@ -190,7 +256,7 @@ Invoke-RestMethod -Uri http://127.0.0.1:8765/api/recommend -Method Post -Content
 - 사진 슬라이드의 이전·다음·재생·정지, 여행 목적 바로 선택, 체크아웃 날짜 검증, 검색 후 추천 결과로 이동을 지원합니다. 슬라이드는 처음에는 정지 상태이며 재생 버튼으로 시작합니다.
 - 사진은 디자인 참고용입니다. 합성 추천 상품의 실제 객실 사진이나 실제 제공 시설을 뜻하지 않습니다. 원본 사이트의 스크립트·분석 추적·로그인·결제 코드는 포함하지 않았습니다.
 
-브라우저 검증은 임시 데이터베이스에서 총 26개 항목을 확인합니다. 데스크톱·모바일·태블릿 캡처와 결과는 `artifacts/`에 있습니다. `python scripts/package_project.py`를 실행하면 소스·사진·글꼴을 포함한 `dist/StayGraph-LOTTE-AX.zip`을 다시 만들 수 있습니다.
+브라우저 검증은 임시 데이터베이스에서 총 31개 항목을 확인합니다. 데스크톱·모바일·태블릿 캡처와 결과는 `artifacts/`에 있습니다. `python scripts/package_project.py`를 실행하면 소스·사진·글꼴을 포함한 `dist/StayGraph-LOTTE-AX.zip`을 다시 만들 수 있습니다.
 
 - [프로젝트 허브](https://app.notion.com/p/40b959378b2281cb9aedd9d51d31ddc9)
 - [데이터 구조·추천 입력 설계](https://app.notion.com/p/40b959378b2281dcb0b6cbbe9180f252)
